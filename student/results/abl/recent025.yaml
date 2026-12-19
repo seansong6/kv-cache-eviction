@@ -1,0 +1,2 @@
+policies:
+  MyPolicy: {recent_frac: 0.25}

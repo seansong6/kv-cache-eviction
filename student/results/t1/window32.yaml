@@ -1,0 +1,2 @@
+policies:
+  H2O: {sink: 4, recent: 32, window: 32, interval: 8}

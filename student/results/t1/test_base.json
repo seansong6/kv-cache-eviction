@@ -1,0 +1,190 @@
+{
+ "meta": {
+  "policy": "H2O",
+  "policy_config": {
+   "sink": 4,
+   "recent": 32,
+   "window": 8,
+   "interval": 8
+  },
+  "split": "cbt-test",
+  "n_items": 128,
+  "reference_config": {
+   "StreamingLLM": {
+    "sink": 4
+   },
+   "H2O": {
+    "sink": 4,
+    "recent": 32,
+    "window": 8,
+    "interval": 8
+   }
+  },
+  "n_questions": 128,
+  "seed": null,
+  "budgets": [
+   256
+  ],
+  "device": "cuda",
+  "dtype": "torch.float16",
+  "gpu": "Tesla V100-SXM2-32GB",
+  "torch": "2.14.1+cu126",
+  "ckpt": "gpt2-medium.pt",
+  "ckpt_sha256": "5150bf3d1d40f82dc42334d0c747db20a0e1c7157a74ee5c9119dc9f8d4c101c",
+  "harness_git": null,
+  "environment": {
+   "python": "3.11.18",
+   "platform": "Linux-5.14.0-741.22.1.el9_9.x86_64-x86_64-with-glibc2.34",
+   "packages": {
+    "numpy": "2.4.6",
+    "tiktoken": "0.14.0",
+    "pyyaml": "6.0.3",
+    "pytest": "9.1.1",
+    "matplotlib": "3.11.2",
+    "torch": "2.14.1+cu126"
+   },
+   "torch": "2.14.1+cu126",
+   "cuda": "12.6",
+   "cudnn": 91002,
+   "device": "cuda",
+   "dtype": "torch.float16",
+   "gpu": "Tesla V100-SXM2-32GB",
+   "environment": {
+    "CPEN455_DTYPE": "float16",
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "PYTHONHASHSEED": "0",
+    "OMP_NUM_THREADS": "4",
+    "MKL_NUM_THREADS": "4",
+    "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:False"
+   },
+   "uv_lock_sha256": "5a88b216f34a9b56c026a4e2031fb936dc582462fef6ca07e7ea08f692abfcd6",
+   "ckpt": "gpt2-medium.pt",
+   "ckpt_sha256": "5150bf3d1d40f82dc42334d0c747db20a0e1c7157a74ee5c9119dc9f8d4c101c",
+   "ckpt_state_sha256": "1273535ac5bd701791b1969977b4d10e287baa68e18383d146a5a6b70cea9ede"
+  },
+  "time": "2026-12-14 10:25:44"
+ },
+ "rows": {
+  "window": {
+   "budgets": {
+    "256": {
+     "Q": 0.25961538461538464,
+     "Acc": 0.226890756302521,
+     "Acc_full": 0.8739495798319328,
+     "n_active": 119,
+     "active_from": 258,
+     "scored_from": 258,
+     "Q_ci95": [
+      0.17272727272727273,
+      0.35
+     ],
+     "dLL": 159.0459178636054,
+     "dNLL": 5.061108383222079,
+     "Acc_by_kind": {
+      "NE": {
+       "n": 119,
+       "Acc": 0.226890756302521,
+       "Acc_full": 0.8739495798319328
+      }
+     },
+     "inactive_max_dnll": 0.12468194961547852,
+     "inactive_mean_dnll": 0.010514777548509019,
+     "R": 1.0
+    }
+   },
+   "error": null,
+   "score": 0.25961538461538464
+  },
+  "StreamingLLM": {
+   "budgets": {
+    "256": {
+     "Q": 0.5192307692307693,
+     "Acc": 0.453781512605042,
+     "Acc_full": 0.8739495798319328,
+     "n_active": 119,
+     "active_from": 258,
+     "scored_from": 258,
+     "Q_ci95": [
+      0.4117647058823529,
+      0.6310679611650486
+     ],
+     "dLL": 69.26566343547917,
+     "dNLL": 2.507265998019954,
+     "Acc_by_kind": {
+      "NE": {
+       "n": 119,
+       "Acc": 0.453781512605042,
+       "Acc_full": 0.8739495798319328
+      }
+     },
+     "inactive_max_dnll": 0.12468194961547852,
+     "inactive_mean_dnll": 0.010514777548509019,
+     "R": 1.0
+    }
+   },
+   "error": null,
+   "score": 0.5192307692307693
+  },
+  "H2O": {
+   "budgets": {
+    "256": {
+     "Q": 0.9134615384615384,
+     "Acc": 0.7983193277310925,
+     "Acc_full": 0.8739495798319328,
+     "n_active": 119,
+     "active_from": 258,
+     "scored_from": 258,
+     "Q_ci95": [
+      0.8425925925925926,
+      0.9791666666666666
+     ],
+     "dLL": 5.897470722679331,
+     "dNLL": 0.06682222716002979,
+     "Acc_by_kind": {
+      "NE": {
+       "n": 119,
+       "Acc": 0.7983193277310925,
+       "Acc_full": 0.8739495798319328
+      }
+     },
+     "inactive_max_dnll": 0.1451835185289383,
+     "inactive_mean_dnll": 0.010406486222522302,
+     "R": 1.0
+    }
+   },
+   "error": null,
+   "score": 0.9134615384615384
+  },
+  "student": {
+   "budgets": {
+    "256": {
+     "Q": 0.9134615384615384,
+     "Acc": 0.7983193277310925,
+     "Acc_full": 0.8739495798319328,
+     "n_active": 119,
+     "active_from": 258,
+     "scored_from": 258,
+     "Q_ci95": [
+      0.8425925925925926,
+      0.9791666666666666
+     ],
+     "dLL": 5.897470722679331,
+     "dNLL": 0.06682222716002979,
+     "Acc_by_kind": {
+      "NE": {
+       "n": 119,
+       "Acc": 0.7983193277310925,
+       "Acc_full": 0.8739495798319328
+      }
+     },
+     "inactive_max_dnll": 0.1451835185289383,
+     "inactive_mean_dnll": 0.010406486222522302,
+     "R": 1.0
+    }
+   },
+   "error": null,
+   "score": 0.9134615384615384
+  }
+ },
+ "full_cache_accuracy": 0.875
+}

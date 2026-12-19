@@ -1,0 +1,2 @@
+policies:
+  MyPolicy: {window: 4, interval: 4}
